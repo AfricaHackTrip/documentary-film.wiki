@@ -1,1 +1,1 @@
-Welcome to the documentary-film wiki!
+Right now we use the wiki to collect [people to talk to](https://github.com/AfricaHackTrip/documentary-film/wiki/People-to-talk-to) and [events](https://github.com/AfricaHackTrip/documentary-film/wiki/Events-to-film) and [places](https://github.com/AfricaHackTrip/documentary-film/wiki/Places-to-film) to film.
