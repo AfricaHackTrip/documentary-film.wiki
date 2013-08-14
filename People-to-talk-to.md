@@ -95,3 +95,11 @@ Add people we should interview.
 * Why we should to talk to him/her: 
 * What to talk about: NairoBits, how tech can change the future of kids
 
+### Carolyne Ekyarisiima
+* Location: Dar es Salaam, Tanzania
+* Project: APPS and GIRLS (https://www.facebook.com/AppsAndGirls)
+* Picture:
+* Video:
+* Bio: Ekyarisiima Carolyne founded Apps and Girls in June 2013 after a Rails Girls and Super sisters workshop in Dar es Salaam. She found that with this project her "dream come true" and could " do something to help women" in her country. (http://supersisters.net/blog/apps-and-girls-tanzania) 
+* Why we should to talk to him/her: 
+* What to talk about: 
