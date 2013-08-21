@@ -1,5 +1,15 @@
 Add people we should interview.
 
+
+### Martha Chumo (confirmed)
+* Location: Nairobi, Kenya
+* Founder of Nairobi Dev School: http://geekfeminism.org/2013/06/26/martha-chumo-founding-nairobi-dev-school/
+* Picture: http://geekfeminism.org/wp-content/uploads/2013/06/martha.jpg
+* Bio: 19(!) year old hacker girl. Started a campaign to raise funds for her to attend Hacker School in NYC, reached goal super quickly, then was denied a visa. So she decided to bring Hacker School to Nairobi.
+* Why we should to talk to him/her: Because she kicks ass.
+* What to talk about: Teaching tech in Kenya, maybe Africa. Open tech schools. Women in tech.
+
+
 ### Jasper Grosskurth (confirmed)
 * Location: Nairobi, Kenya
 * Author of http://mobileafricarevisited.files.wordpress.com/2009/09/futures-of-technology-in-africa.pdf
