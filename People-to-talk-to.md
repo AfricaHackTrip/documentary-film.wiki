@@ -30,6 +30,16 @@ Add people we should interview.
 * Why we should to talk to him/her: Because he is super knowledgeable, and a mindblowing person. He is able to connect post-colonialism and the rise of tech in Africa in a casual conversation. Because his blog is one of the leading tech blogs from Africa. Because he wrote a book on innovation, tech and entrepreneurship in Africa. Because he knows the people behind the products.
 * What to talk about: All of the above. 
 
+
+## Nivi Mukherjee
+* Location: Nairobi, Kenya
+* Founder of eLimu: http://e-limu.org/ which takes interactive tablets into the classroom.
+* Picture: http://e-limu.org/images/stories/nivilaunch.png
+* Video: http://www.youtube.com/watch?feature=player_embedded&v=ckIdF2dG0E4
+* Bio: Nivi Mukherjee is the co-founder and CEO of eLimu. As a social entrepreneur, technophile and community volunteer, she is passionate about empowering youth and engaging in community initiatives that foster development and fun. She was the Education Quality Assurance Manager at the Institute of Software Technologies, an IT training company based in Nairobi. She also runs Maisha ni Matamu, a "funucational" social project that aims to bring a day full of joy every month to children who are underprivileged and/or orphaned. In her spare time, Nivi organizes cultural festivals, bakes, knits, runs half marathons, folds origami and plays Fußball. As a child, her favourite toy was the Speak & Spell. (http://e-limu.org/index.php?option=com_content&view=article&id=27&Itemid=51)
+* Why we should to talk to him/her: Because she quit her job to start something awesome. Because e-Limu does not just bring tablets into classrooms, but changes the way children are being educated in Kenya.
+* What to talk about: e-Limu, tech as a teaching tool
+
 ### Kepha Ngito 
 * Location: Nairobi, Kenya
 * Founder of http://www.mapkibera.org/
