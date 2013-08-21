@@ -4,7 +4,7 @@ Add people we should interview.
 * Location: Nairobi, Kenya
 * Author of http://mobileafricarevisited.files.wordpress.com/2009/09/futures-of-technology-in-africa.pdf
 * Managing Director of http://researchsolutionsafrica.com/
-* Picture: http://researchsolutionsafrica.com/templates/images/mgt/jasper.jpg
+* Picture: http://inschrijven.nabc.nl/portals/1/images/Event03112010/Bob_van_der_Bijl.jpg
 * Video: http://vimeo.com/17758184 and a short interview: http://www.youtube.com/watch?v=-cZE0TeegWs 
 * Bio: Researcher, Networker and Consultant. Studied in the Netherlands, PhD in Integrated Sustainability Assessment. More on bio: http://www.ascleiden.nl/?q=cooperation/ASC-community/members/jasper-grosskurth
 * Why we should to talk to him/her: Because he is an expert in the field of the future of tech in Africa. 
@@ -79,7 +79,6 @@ Add people we should interview.
 ### Mark  Kamau
 * Location: Nairobi, Kenya
 * Research Lead at http://www.ihub.co.ke/uxlab/about
-* Her blog: http://jessicacolaco.wordpress.com/
 * Picture: http://www.ihub.co.ke/uploads/default/files/team/mark.jpg
 * Video: http://vimeo.com/7813460
 * Bio: "Mark Kamau is a designer at heart and is passionate about design. He has been teaching design for over a decade and has international experience both in the continent and in Europe. He is passionate and excited about Africa and believes Africa should engage intelligently to solve her own socio-economic problems. He believes smart design truly has power to change Africa!" http://www.ihub.co.ke/uxlab/about
