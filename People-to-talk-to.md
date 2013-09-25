@@ -1,8 +1,5 @@
 Add people we should interview.
 
-### Schedule
-
-* date/time/person/location
 
 ### Martha Chumo (confirmed)
 * Location: Nairobi, Kenya
