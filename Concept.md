@@ -21,6 +21,7 @@ BACKGROUND
 * Before: Digital divide
 * After: "Leapfrogging" > skipping a generation in tech, e.g. no landline phones or desktop computers > mobile phones + internet
 * Availability of Internet lead to tech hubs, IT education, innovation
+* Tech high on political agenda
 
 TRANSITION: mention hubs > this is where we went
 
@@ -74,6 +75,7 @@ TRANSITION
 WRAP-UP
 * First sentence from scene on balcony in Nairobi: "Come on, wrap-up time!"
 * Random bits we want to show / that are important/meaningful to us (everybody picks something): recap bits, interview snips
+* Eric: It would be cool to have Africans do a EuroHackTrip (video no.??)
 
 TRANSITION: credits start, but film goes on, shows the crazy stuff
 
