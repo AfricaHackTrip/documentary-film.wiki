@@ -2,9 +2,9 @@ STORYLINE // THE PLAN
 
 INTRO       
 * "Over one year ago, I read an article.."
-* heroic music & star wars style roll-in of text
+* heroic music & star wars style roll-in of text?
 * cut together 4 different Greg intros  kigali_8604/nairobi 9851/kampala 8156
-* who are we > bunch of friends / no org
+* who are we > bunch of friends / no org > superimpose slides from presentations?  
 * why / where > learn, explore, connect
 * emotional bit: Greg on balcony, speech
 * add some mood shots with audio of intro speech (events, travel, people, laptops...)
