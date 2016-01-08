@@ -4,17 +4,18 @@ INTRO
 * "Over one year ago, I read an article.."
 * heroic music & star wars style roll-in of text?
 * cut together 4 different Greg intros  kigali_8604/nairobi 9851/kampala 8156
-* who are we > bunch of friends / no org > superimpose slides from presentations?  
+* who are we > bunch of friends / no org (superimpose slides from presentations?)  
 * why / where > learn, explore, connect
-* emotional bit: Greg on balcony, speech
+* emotional bit: Greg on balcony, speech (see: https://vimeo.com/76040355)
 * add some mood shots with audio of intro speech (events, travel, people, laptops...)
-* fade in a map
-* Jimmy "Is it a hack? Is it a trip?" - here or at the end?
+* fade in a map (superimpose slide from presentations?)
+* Jimmy "Is it a hack? Is it a trip?" - here or at the end? (see: https://vimeo.com/76040355)
 
 TRANSITION 
 
 BACKGROUND
-[Vicy: Find material for Witek!]
+**SEE FIRST VERSION / RAW CUT: https://dl.dropboxusercontent.com/u/732913/AfricaHackTrip-background-raw-cut.mp4 **
+[Vicy: Find material for Witek! - done]
 * Lots of interviews: Eric (ginger beard, orange wall 8056 - 8059), Jasper (for example: 1398 = nairobi 8064,8065, 8066), etc..
 * Cables / infrastructure > Hubs
 * 2009: First cable > tech explosion
@@ -52,6 +53,7 @@ HUBS / TECH COMMUNITY
 TRANSITION: mozilla, nairobi dev school
 
 EDUCATION (&WOMEN)
+[For women, see: https://vimeo.com/83678627]
 * Main question: Which educational options do people have in the East African tech communities? > How do I become a hacker in East Africa? How do I get into tech? Where do people in tech community come from? > Answer: Universities, Educational Meetups / Events, Company Initiatives
 * People stories, Interviews
 * Examples: Nairobi Dev School, Kampabits, Makerere University, NLab, Techno Mamas, Apps and Girls, Akira Chix, 
