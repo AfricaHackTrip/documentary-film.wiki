@@ -4,11 +4,11 @@ INTRO
 * "Over one year ago, I read an article.."
 * heroic music & star wars style roll-in of text?
 * cut together 4 different Greg intros  kigali_8604/nairobi 9851/kampala 8156
-* who are we > bunch of friends / no org (superimpose slides from presentations?)  
+* who are we > bunch of friends / no org (superimpose slides from presentations? https://www.dropbox.com/sh/bnff2uhbsybuvoy/AADc9R5HLHKxnm5wtWguNvVca?dl=0)  
 * why / where > learn, explore, connect
 * emotional bit: Greg on balcony, speech (see: https://vimeo.com/76040355)
 * add some mood shots with audio of intro speech (events, travel, people, laptops...)
-* fade in a map (superimpose slide from presentations?)
+* fade in a map (superimpose slide from presentations? https://www.dropbox.com/sh/bnff2uhbsybuvoy/AADc9R5HLHKxnm5wtWguNvVca?dl=0)
 * Jimmy "Is it a hack? Is it a trip?" - here or at the end? (see: https://vimeo.com/76040355)
 
 TRANSITION 
