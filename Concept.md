@@ -1,4 +1,5 @@
 * This is the link for the heroku app: http://aht-watcher.herokuapp.com/videos/all   
+* This is the clip list: https://docs.google.com/spreadsheets/d/1Y3PSR-tZ7WakSn9dagz2BtmcYmakUNf21k2-NByJh7o/edit#gid=0
 
 GENERAL QUESTIONS FROM JAKUB   
 
