@@ -1,5 +1,6 @@
-* This is the link for the heroku app: http://aht-watcher.herokuapp.com/videos/all   
-* This is the clip list: https://docs.google.com/spreadsheets/d/1Y3PSR-tZ7WakSn9dagz2BtmcYmakUNf21k2-NByJh7o/edit#gid=0
+* AHT Watcher app: http://aht-watcher.herokuapp.com/videos/all   
+* Clip list: https://docs.google.com/spreadsheets/d/1Y3PSR-tZ7WakSn9dagz2BtmcYmakUNf21k2-NByJh7o/edit#gid=0
+* Rough cut previews: https://www.dropbox.com/sh/y6l9drwlkrpqr3w/AAAP4rOKnEebjXdbKvoKw3mVa?dl=0
 
 GENERAL QUESTIONS FROM JAKUB   
 
@@ -29,8 +30,6 @@ INTRO (~2-3 minutes)
 TRANSITION 
 
 BACKGROUND (~5-7 minutes)    
-**SEE FIRST VERSION / RAW CUT: https://dl.dropboxusercontent.com/u/732913/AfricaHackTrip-background-raw-cut.mp4 **  
-[Vicy: Find material for Witek! - done]
 * Lots of interviews: Eric (ginger beard, orange wall 8056 - 8059), Jasper (for example: 1398 = nairobi 8064,8065, 8066), etc..
 * Cables / infrastructure > Hubs
 * 2009: First cable > tech explosion
