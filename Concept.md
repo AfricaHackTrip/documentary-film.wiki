@@ -1,8 +1,12 @@
+## Meta
+
 * [AHT Watcher app](http://aht-watcher.herokuapp.com/videos/all)
+* [Project management (Trello)](https://trello.com/b/SChu2psH/aht-movie)
 * [Clip list](https://docs.google.com/spreadsheets/d/1Y3PSR-tZ7WakSn9dagz2BtmcYmakUNf21k2-NByJh7o/edit#gid=0)
 * [Rough cut previews](https://www.dropbox.com/sh/y6l9drwlkrpqr3w/AAAP4rOKnEebjXdbKvoKw3mVa?dl=0)
+* [Pad for editing feedback/discussion](https://titanpad.com/edi0ugEFjZ)
 
-GENERAL QUESTIONS FROM JAKUB   
+## Editing guidelines
 
 * Audience: = Other hackers, plus people from the tech / start-up industry who are interested in Africa - and people concerned with Africa who are interested in tech / hubs, etc. The movie will potentially be shown at re:publica as part of GIG. "Confusing" terminology is therefore ok.
 * Additional photos can be found here: https://www.flickr.com/groups/africahacktrip/  
@@ -14,7 +18,7 @@ And then of course, there's hours and hours of material like bus rides, mountain
 * To my mind, the editor's challenge will be to not just have talking white male heads - so I guess, many layovers. Then again, that is a good thing for all the footage without sound.
    
 
-STORYLINE // THE PLAN  
+## Story line
 
 INTRO (~2-3 minutes)       
 * "Over one year ago, I read an article.."
