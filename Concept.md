@@ -20,7 +20,7 @@ And then of course, there's hours and hours of material like bus rides, mountain
 
 ## Story line
 
-INTRO (~2-3 minutes)       
+### INTRO (~2-3 minutes)       
 * "Over one year ago, I read an article.."
 * heroic music & star wars style roll-in of text?
 * cut together 4 different Greg intros  kigali_8604/nairobi 9851/kampala 8156
@@ -33,7 +33,7 @@ INTRO (~2-3 minutes)
 
 TRANSITION 
 
-BACKGROUND (~5-7 minutes)    
+### BACKGROUND (~5-7 minutes)    
 * Lots of interviews: Eric (ginger beard, orange wall 8056 - 8059), Jasper (for example: 1398 = nairobi 8064,8065, 8066), etc..
 * Cables / infrastructure > Hubs
 * 2009: First cable > tech explosion
@@ -44,7 +44,7 @@ BACKGROUND (~5-7 minutes)
 
 TRANSITION: mention hubs > this is where we went
 
-TEAM / TRIP / EVENTS / META (~5 minutes)  
+### TEAM / TRIP / EVENTS / META (~5 minutes)  
 * main point to get across in this section: connection!! we want connection, connection only really happens when you meet in person (intuitive, rather than rational, part)
 * Discussions before first event > Kenya terrace, iHub Cafe
 * Main points: 
@@ -59,31 +59,33 @@ merge footage from all 4 locations together into one and show "typical" event: t
 * some music / trailer-style sections
 > Pigs, Volcano?
 
-TRANSITION
+### HACKERS (~4 minutes)
+* people introducing themselves, what they do, how they got there (e.g. phil, boses, akaliza)
 
-HUBS / TECH COMMUNITY (~5-7 minutes)  
+TRANSITION: many of those people find space to work and develop in hubs
+
+### HUBS (~2-5 minutes)  
 * Intro to section: Tayo (demo 9191-9196) - emergence and role of hubs in Africa
 * Interviews with managers of hubs or members > choose best 
 * This section should explain the role of hubs in Africa (and what a hub is), why they are important > internet, exchange with others
-* Main points: role of hubs - hubs build communities, but there is also community stuff happening outside of hubs, example: mozilla, js user group (vicky jr.)
+* Main points: role of hubs - hubs build communities, , example: mozilla, js user group (vicky jr.)
 * Subpoints: community management, financing (government, private funding), infrastructure, members
 
-TRANSITION: mozilla, nairobi dev school
+TRANSITION: but there is also community stuff happening outside of hubs
 
-EDUCATION (&WOMEN)   
-[For women, see: https://vimeo.com/83678627]
-* Main question: Which educational options do people have in the East African tech communities? > How do I become a hacker in East Africa? How do I get into tech? Where do people in tech community come from? > Answer: Universities, Educational Meetups / Events, Company Initiatives
-* People stories, Interviews
-* Examples: Nairobi Dev School, Kampabits, Makerere University, NLab, Techno Mamas, Apps and Girls, Akira Chix, 
-* Edu Apps: Shule
-1. Universities
-2. Community Initiatives
-3. Apps / Tech
+### COMMUNITIES (~3-5 minutes)  
+* show projects including tech communities, education initiatives, girls initiatives like
+  * mozilla
+  * nairobi dev school
+  * akirachix
+  * nlab/techno mamas
+  * apps n girls
+  * GeekGirlKampala
 
-TRANSITION
+TRANSITION: communities dealing with products/market like ux labs/marc
 
-PRODUCTS / PEOPLE & STORIES
-* Unique environment > problems / opprtunities > products to solve them
+### PRODUCTS AND MARKETS
+* Unique environment > problems / opportunities > products to solve them
 * Payment systems (how do they work?), no credit cards, M-Pesa, Kipochi Interview
 * Low Tech Solutions (SMS, USSD)
 * No legacy tech
@@ -92,7 +94,7 @@ PRODUCTS / PEOPLE & STORIES
 
 TRANSITION
 
-WRAP-UP (~2 minutes)  
+### WRAP-UP (~2 minutes)  
 * First sentence from scene on balcony in Nairobi: "Come on, wrap-up time!"
 * Random bits we want to show / that are important/meaningful to us (everybody picks something): recap bits, interview snips
 * Eric: It would be cool to have Africans do a EuroHackTrip (video no.??)
