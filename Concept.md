@@ -2,8 +2,8 @@
 
 * [AHT Watcher app](http://aht-watcher.herokuapp.com/videos/all)
 * [Project management (Trello)](https://trello.com/b/SChu2psH/aht-movie)
-* [Clip list](https://docs.google.com/spreadsheets/d/1Y3PSR-tZ7WakSn9dagz2BtmcYmakUNf21k2-NByJh7o/edit#gid=0)
-* [Rough cut previews](https://www.dropbox.com/sh/y6l9drwlkrpqr3w/AAAP4rOKnEebjXdbKvoKw3mVa?dl=0)
+* [Clip list (Spreadsheets)](https://docs.google.com/spreadsheets/d/1Y3PSR-tZ7WakSn9dagz2BtmcYmakUNf21k2-NByJh7o/edit#gid=0)
+* [Cut previews (Dropbox)](https://www.dropbox.com/sh/y6l9drwlkrpqr3w/AAAP4rOKnEebjXdbKvoKw3mVa?dl=0)
 * [Pad for editing feedback/discussion](https://titanpad.com/edi0ugEFjZ)
 
 ## Editing guidelines
