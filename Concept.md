@@ -82,7 +82,7 @@ TRANSITION: but there is also community stuff happening outside of hubs
   * apps n girls
   * GeekGirlKampala
 
-TRANSITION: communities dealing with products/market like ux labs/marc
+TRANSITION: communities dealing with products/market like ux labs/mark
 
 ### PRODUCTS AND MARKETS
 * Unique environment > problems / opportunities > products to solve them
